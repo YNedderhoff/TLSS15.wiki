@@ -12,4 +12,4 @@ optimierungsverfahren: hill climbing,
 
 viterbi + perceptron?
 
-maxent
+maxent (https://web.stanford.edu/class/cs124/lec/Maximum_Entropy_Classifiers.pdf)
