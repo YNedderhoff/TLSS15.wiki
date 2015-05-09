@@ -1,15 +1,7 @@
-todo
-
-leere datei bei evaluation
-
-alpha jede iteration minimieren
-
-token bei jeder iteration random durchlaufen [x]
-
-mutual information bei affixes
-
-optimierungsverfahren: hill climbing, 
-
-viterbi + perceptron?
-
-maxent (https://web.stanford.edu/class/cs124/lec/Maximum_Entropy_Classifiers.pdf)
+* empty file for evaluation [x] _fixed not only for evaluation, but for every task_
+* alpha jede iteration minimieren
+* token bei jeder iteration random durchlaufen [x] 
+* mutual information bei affixes
+* optimierungsverfahren: hill climbing, ...
+* viterbi + perceptron?
+* maxent (https://web.stanford.edu/class/cs124/lec/Maximum_Entropy_Classifiers.pdf)
