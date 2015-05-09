@@ -1,4 +1,5 @@
 * empty file for evaluation [x] _fixed not only for evaluation, but for every task_
+* every prediction is NN for evaluation [x]
 * alpha jede iteration minimieren [x]
 * token bei jeder iteration random durchlaufen [x] 
 * mutual information bei affixes
