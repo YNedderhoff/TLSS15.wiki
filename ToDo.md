@@ -1,5 +1,5 @@
 * empty file for evaluation [x] _fixed not only for evaluation, but for every task_
-* alpha jede iteration minimieren
+* alpha jede iteration minimieren [x]
 * token bei jeder iteration random durchlaufen [x] 
 * mutual information bei affixes
 * optimierungsverfahren: hill climbing, ...
